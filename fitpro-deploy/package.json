@@ -1,0 +1,16 @@
+{
+  "name": "fitpro-app",
+  "version": "1.0.0",
+  "description": "FitPro — PWA Allenamento con AI Coach",
+  "private": true,
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "node-fetch": "^3.3.2"
+  },
+  "scripts": {
+    "dev": "vercel dev",
+    "deploy": "vercel --prod"
+  }
+}
